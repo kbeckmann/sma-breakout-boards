@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name extra)(type Legacy)(uri ${KIPRJMOD}/../symbols/extra.lib)(options "")(descr ""))
+)

@@ -1,0 +1,15 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LY68S3200SLT
+D 8-Mbit, 2.7 to 3.6V, SPI Flash Memory, SOIC-8
+K flash memory spi
+F http://ww1.microchip.com/downloads/en/DeviceDoc/20005045C.pdf
+$ENDCMP
+#
+$CMP USB_A_Stacked
+D USB Type A connector
+K connector USB
+F  ~
+$ENDCMP
+#
+#End Doc Library

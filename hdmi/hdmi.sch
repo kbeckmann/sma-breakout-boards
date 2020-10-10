@@ -1,0 +1,405 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Connector:HDMI_A_1.4 J2
+U 1 1 5F81BAA1
+P 7400 2300
+F 0 "J2" H 7830 2346 50  0000 L CNN
+F 1 "HDMI_A_1.4" H 7830 2255 50  0000 L CNN
+F 2 "extra:BOOMELE_HDMI-001" H 7425 2300 50  0001 C CNN
+F 3 "https://en.wikipedia.org/wiki/HDMI" H 7425 2300 50  0001 C CNN
+	1    7400 2300
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_Coaxial J1
+U 1 1 5F81DB4B
+P 2000 1500
+F 0 "J1" H 2100 1382 50  0000 L CNN
+F 1 "D2+" H 2100 1473 50  0000 L CNN
+F 2 "Connector_Coaxial:SMA_Amphenol_132291_Vertical" H 2000 1500 50  0001 C CNN
+F 3 " ~" H 2000 1500 50  0001 C CNN
+	1    2000 1500
+	-1   0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR0101
+U 1 1 5F81DC34
+P 2000 2650
+F 0 "#PWR0101" H 2000 2400 50  0001 C CNN
+F 1 "GND" H 2005 2477 50  0000 C CNN
+F 2 "" H 2000 2650 50  0001 C CNN
+F 3 "" H 2000 2650 50  0001 C CNN
+	1    2000 2650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2000 2650 2000 2500
+$Comp
+L Connector:Conn_Coaxial J3
+U 1 1 5F81FE16
+P 2400 1600
+F 0 "J3" H 2500 1482 50  0000 L CNN
+F 1 "D2-" H 2500 1573 50  0000 L CNN
+F 2 "Connector_Coaxial:SMA_Amphenol_132291_Vertical" H 2400 1600 50  0001 C CNN
+F 3 " ~" H 2400 1600 50  0001 C CNN
+	1    2400 1600
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_Coaxial J4
+U 1 1 5F82504C
+P 2800 1700
+F 0 "J4" H 2900 1582 50  0000 L CNN
+F 1 "D1+" H 2900 1673 50  0000 L CNN
+F 2 "Connector_Coaxial:SMA_Amphenol_132291_Vertical" H 2800 1700 50  0001 C CNN
+F 3 " ~" H 2800 1700 50  0001 C CNN
+	1    2800 1700
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_Coaxial J5
+U 1 1 5F82505B
+P 3200 1800
+F 0 "J5" H 3300 1682 50  0000 L CNN
+F 1 "D1-" H 3300 1773 50  0000 L CNN
+F 2 "Connector_Coaxial:SMA_Amphenol_132291_Vertical" H 3200 1800 50  0001 C CNN
+F 3 " ~" H 3200 1800 50  0001 C CNN
+	1    3200 1800
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_Coaxial J6
+U 1 1 5F82C864
+P 3600 1900
+F 0 "J6" H 3700 1782 50  0000 L CNN
+F 1 "D0+" H 3700 1873 50  0000 L CNN
+F 2 "Connector_Coaxial:SMA_Amphenol_132291_Vertical" H 3600 1900 50  0001 C CNN
+F 3 " ~" H 3600 1900 50  0001 C CNN
+	1    3600 1900
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_Coaxial J7
+U 1 1 5F82C873
+P 4000 2000
+F 0 "J7" H 4100 1882 50  0000 L CNN
+F 1 "D0-" H 4100 1973 50  0000 L CNN
+F 2 "Connector_Coaxial:SMA_Amphenol_132291_Vertical" H 4000 2000 50  0001 C CNN
+F 3 " ~" H 4000 2000 50  0001 C CNN
+	1    4000 2000
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_Coaxial J8
+U 1 1 5F82C879
+P 4400 2100
+F 0 "J8" H 4500 1982 50  0000 L CNN
+F 1 "CK+" H 4500 2073 50  0000 L CNN
+F 2 "Connector_Coaxial:SMA_Amphenol_132291_Vertical" H 4400 2100 50  0001 C CNN
+F 3 " ~" H 4400 2100 50  0001 C CNN
+	1    4400 2100
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_Coaxial J9
+U 1 1 5F82C888
+P 4800 2200
+F 0 "J9" H 4900 2082 50  0000 L CNN
+F 1 "CK-" H 4900 2173 50  0000 L CNN
+F 2 "Connector_Coaxial:SMA_Amphenol_132291_Vertical" H 4800 2200 50  0001 C CNN
+F 3 " ~" H 4800 2200 50  0001 C CNN
+	1    4800 2200
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	2200 1500 5650 1500
+Wire Wire Line
+	5000 2200 7000 2200
+Wire Wire Line
+	4800 2400 4800 2500
+Connection ~ 2000 2500
+Wire Wire Line
+	2000 2500 2000 1700
+Wire Wire Line
+	2400 1800 2400 2500
+Wire Wire Line
+	2000 2500 2400 2500
+Connection ~ 2400 2500
+Wire Wire Line
+	2400 2500 2800 2500
+Wire Wire Line
+	2800 1900 2800 2500
+Connection ~ 2800 2500
+Wire Wire Line
+	2800 2500 3200 2500
+Wire Wire Line
+	3200 2000 3200 2500
+Connection ~ 3200 2500
+Wire Wire Line
+	3200 2500 3600 2500
+Wire Wire Line
+	3600 2100 3600 2500
+Connection ~ 3600 2500
+Wire Wire Line
+	3600 2500 4000 2500
+Wire Wire Line
+	4000 2200 4000 2500
+Connection ~ 4000 2500
+Wire Wire Line
+	4000 2500 4400 2500
+Wire Wire Line
+	4400 2300 4400 2500
+Connection ~ 4400 2500
+Wire Wire Line
+	4400 2500 4800 2500
+$Comp
+L power:GND #PWR0102
+U 1 1 5F83060C
+P 7200 3800
+F 0 "#PWR0102" H 7200 3550 50  0001 C CNN
+F 1 "GND" H 7205 3627 50  0000 C CNN
+F 2 "" H 7200 3800 50  0001 C CNN
+F 3 "" H 7200 3800 50  0001 C CNN
+	1    7200 3800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7200 3800 7200 3500
+Wire Wire Line
+	7300 3400 7300 3500
+Wire Wire Line
+	7300 3500 7200 3500
+Connection ~ 7200 3500
+Wire Wire Line
+	7200 3500 7200 3400
+Wire Wire Line
+	7400 3400 7400 3500
+Wire Wire Line
+	7400 3500 7300 3500
+Connection ~ 7300 3500
+Wire Wire Line
+	7500 3400 7500 3500
+Wire Wire Line
+	7500 3500 7400 3500
+Connection ~ 7400 3500
+Wire Wire Line
+	7600 3400 7600 3500
+Wire Wire Line
+	7600 3500 7500 3500
+Connection ~ 7500 3500
+Wire Wire Line
+	7700 3400 7700 3500
+Wire Wire Line
+	7700 3500 7600 3500
+Connection ~ 7600 3500
+$Comp
+L power:+5V #PWR0103
+U 1 1 5F832BE6
+P 7400 1100
+F 0 "#PWR0103" H 7400 950 50  0001 C CNN
+F 1 "+5V" H 7415 1273 50  0000 C CNN
+F 2 "" H 7400 1100 50  0001 C CNN
+F 3 "" H 7400 1100 50  0001 C CNN
+	1    7400 1100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7400 1100 7400 1200
+$Comp
+L Device:C_Small C1
+U 1 1 5F834153
+P 5750 1500
+F 0 "C1" V 5700 1650 50  0000 C CNN
+F 1 "100n" V 5700 1350 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 5750 1500 50  0001 C CNN
+F 3 "~" H 5750 1500 50  0001 C CNN
+	1    5750 1500
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	5850 1500 7000 1500
+Wire Wire Line
+	4600 2100 7000 2100
+Wire Wire Line
+	4200 2000 5950 2000
+Wire Wire Line
+	3800 1900 5650 1900
+Wire Wire Line
+	3400 1800 5950 1800
+Wire Wire Line
+	3000 1700 5650 1700
+Wire Wire Line
+	2600 1600 5950 1600
+$Comp
+L Device:C_Small C4
+U 1 1 5F83557A
+P 6050 1600
+F 0 "C4" V 6000 1750 50  0000 C CNN
+F 1 "100n" V 6000 1450 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 6050 1600 50  0001 C CNN
+F 3 "~" H 6050 1600 50  0001 C CNN
+	1    6050 1600
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	6150 1600 7000 1600
+$Comp
+L Device:C_Small C5
+U 1 1 5F83571E
+P 6050 1800
+F 0 "C5" V 6000 1950 50  0000 C CNN
+F 1 "100n" V 6000 1650 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 6050 1800 50  0001 C CNN
+F 3 "~" H 6050 1800 50  0001 C CNN
+	1    6050 1800
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	6150 1800 7000 1800
+$Comp
+L Device:C_Small C6
+U 1 1 5F8357E2
+P 6050 2000
+F 0 "C6" V 6000 2150 50  0000 C CNN
+F 1 "100n" V 6000 1850 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 6050 2000 50  0001 C CNN
+F 3 "~" H 6050 2000 50  0001 C CNN
+	1    6050 2000
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	6150 2000 7000 2000
+$Comp
+L Device:C_Small C2
+U 1 1 5F8358E4
+P 5750 1700
+F 0 "C2" V 5700 1850 50  0000 C CNN
+F 1 "100n" V 5700 1550 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 5750 1700 50  0001 C CNN
+F 3 "~" H 5750 1700 50  0001 C CNN
+	1    5750 1700
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	5850 1700 7000 1700
+$Comp
+L Device:C_Small C3
+U 1 1 5F8359A8
+P 5750 1900
+F 0 "C3" V 5700 2050 50  0000 C CNN
+F 1 "100n" V 5700 1750 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 5750 1900 50  0001 C CNN
+F 3 "~" H 5750 1900 50  0001 C CNN
+	1    5750 1900
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	5850 1900 7000 1900
+$Comp
+L Connector_Generic:Conn_01x07 J10
+U 1 1 5F822137
+P 5500 2700
+F 0 "J10" H 5500 3100 50  0000 C CNN
+F 1 "Conn_01x07" H 5800 2700 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical" H 5500 2700 50  0001 C CNN
+F 3 "~" H 5500 2700 50  0001 C CNN
+	1    5500 2700
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:GND #PWR0104
+U 1 1 5F8242E7
+P 6100 3100
+F 0 "#PWR0104" H 6100 2850 50  0001 C CNN
+F 1 "GND" H 6105 2927 50  0000 C CNN
+F 2 "" H 6100 3100 50  0001 C CNN
+F 3 "" H 6100 3100 50  0001 C CNN
+	1    6100 3100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6100 3100 6100 3000
+Wire Wire Line
+	6100 3000 5700 3000
+$Comp
+L power:+5V #PWR0105
+U 1 1 5F826214
+P 6000 2900
+F 0 "#PWR0105" H 6000 2750 50  0001 C CNN
+F 1 "+5V" V 6015 3028 50  0000 L CNN
+F 2 "" H 6000 2900 50  0001 C CNN
+F 3 "" H 6000 2900 50  0001 C CNN
+	1    6000 2900
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	6000 2900 5700 2900
+Wire Wire Line
+	5700 2400 7000 2400
+Wire Wire Line
+	5700 2500 6700 2500
+Wire Wire Line
+	6700 2500 6700 2600
+Wire Wire Line
+	6700 2600 7000 2600
+Wire Wire Line
+	5700 2600 6650 2600
+Wire Wire Line
+	6650 2600 6650 2700
+Wire Wire Line
+	6650 2700 7000 2700
+Wire Wire Line
+	7000 2900 6600 2900
+Wire Wire Line
+	6600 2900 6600 2700
+Wire Wire Line
+	6600 2700 5700 2700
+Wire Wire Line
+	5700 2800 6550 2800
+Wire Wire Line
+	6550 2800 6550 3000
+Wire Wire Line
+	6550 3000 7000 3000
+Text Label 6550 1500 0    50   ~ 0
+D2+
+Text Label 6550 1600 0    50   ~ 0
+D2-
+Text Label 6550 1700 0    50   ~ 0
+D1+
+Text Label 6550 1800 0    50   ~ 0
+D1-
+Text Label 6550 1900 0    50   ~ 0
+D0+
+Text Label 6550 2000 0    50   ~ 0
+D0-
+Text Label 6550 2100 0    50   ~ 0
+CK+
+Text Label 6550 2200 0    50   ~ 0
+CK-
+Text Label 5150 1500 0    50   ~ 0
+D2'+
+Text Label 5150 1600 0    50   ~ 0
+D2'-
+Text Label 5150 1700 0    50   ~ 0
+D1'+
+Text Label 5150 1800 0    50   ~ 0
+D1'-
+Text Label 5150 1900 0    50   ~ 0
+D0'+
+Text Label 5150 2000 0    50   ~ 0
+D0'-
+$EndSCHEMATC
